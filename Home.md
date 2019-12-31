@@ -10,6 +10,12 @@
 |date_created|TimeStamp|Not Null|
 |date_updated|TimeStamp|Not Null|
 
+# LIKES
+| Column Name        | Data Type           | Constraints  |
+| ------------- |:-------------:| -----:|
+| liker_id      |Integer| Not Null|
+| post_id      | Integer |  Not Null |
+
 # FOLLOWERS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
@@ -26,6 +32,15 @@
 |body|text|Not Null|
 |status|String|Values: Publishes, draft, scheduled|
 |views|Integer|Not Null|
+|date_created|TimeStamp|Not Null|
+|date_updated|TimeStamp|Not Null|
+
+# COMMENTS
+| Column Name        | Data Type           | Constraints  |
+| ------------- |:-------------:| -----:|
+| commentor_id(uder_id) |Integer| Not Null|
+| post_id      | Integer |  Not Null |
+|body|Text|Not Null|
 |date_created|TimeStamp|Not Null|
 |date_updated|TimeStamp|Not Null|
 
