@@ -1,67 +1,84 @@
 # USER
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| user_id      |Integer| P.K, Not Null|
-| username      | String      |   Unique, Not Null |
-| email | String      |    Unique, Not Null |
-|password_digest|String|salted password, Not Null|
-|first_name|String|Not Null|
-|last_name|String|Not Null|
-|date_created|TimeStamp|Not Null|
-|date_updated|TimeStamp|Not Null|
-
+| id     |integer| not null, primary key|
+| username      | string      |   not null, indexed, unique |
+| email | string      | not null, indexed, unique |
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|first_name|string|not null|
+|last_name|string|not null|
+| created_at |datetime|not null|
+| modified_at |datetime|not null|
+* index on username, unique: true
+* index on email, unique: true
+* index on session_token, unique: true
 # LIKES
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| liker_id      |Integer| Not Null|
-| post_id      | Integer |  Not Null |
-
+|id|integer|not null, primary key|
+| liker_id      |integer| not null, indexed, foreign key|
+| post_id      | integer |  not null, indexed, foreign key |
+|created_at|datetime|not null|
+|modified_at|datetime|not null|
+* index on liker_id
+* index on post_id
+* liker_id references users
+* post_id references posts
 # FOLLOWERS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| user_id      |Integer| Not Null|
-| follow_user_id      | Integer |  Not Null |
-
+| user_id      |integer| not null, indexed, foreign key|
+| follow_user_id      | integer | not null, indexed, foreign key |
+* index on user_id
+* index on follow_user_id
+* user_id references users
+* follow_user_id references posts
 # POSTS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| post_id      |Integer| P.K, Not Null|
-| user_id      |Integer| Not Null|
-| image_path      | String      |   N.C. |
-| title | String      |   Not Null |
+| id      |integer| P.K, not null|
+| user_id   |integer| not null, indexed, foreign key|
+|collection_id|integer|not null, indexed, foreign key
+| title | string      |   not null |
 |body|text|Not Null|
-|status|String|Values: Publishes, draft, scheduled|
-|views|Integer|Not Null|
-|date_created|TimeStamp|Not Null|
-|date_updated|TimeStamp|Not Null|
-
+|status|string|Values: Publishes, draft, scheduled|
+|views|integer|not null|
+| created_at |datetime|not null|
+| modified_at |datetime|not null|
+* index on user_id
+* index on collection_id
+* user_id references users
+* collection_id references collections
 # COMMENTS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| commentor_id(uder_id) |Integer| Not Null|
-| post_id      | Integer |  Not Null |
-|body|Text|Not Null|
-|date_created|TimeStamp|Not Null|
-|date_updated|TimeStamp|Not Null|
-
+|id|integer|not null, primary key
+| author_id |integer| not null, indexed, foreign key|
+| post_id      | integer | not null, indexed, foreign key |
+|body|Text|not null|
+| created_at |datetime|not null|
+| modified_at |datetime|not null|
+* index on author_id
+* index on post_id
+* author_id references users
+* post_id references posts
 # POST_COLLECTIONS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| collection_id      |Integer| Not Null|
-| post_id      | Integer |  Not Null |
-
+| collection_id |integer| not null, indexed, foreign key|
+| post_id      | integer |  not null, indexed, foreign key |
+* index on collection_id
+* index on post_id
+* collection_id references collections
+* post_id references posts
 # COLLECTIONS
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
-| collection_id      |Integer|  Not Null|
-| user_id      |Integer| Not Null|
-| image_path      | String      |   N.C. |
-| name | String      |   Not Null |
-|subtitle|string|Not Null|
-|follower|Integer|Not Null|
+| id      |integer| not null|
+| name | string      | not null, unique, indexed |
+|subtitle|string|not null|
+|followers|integer|not null|
+* index on name, unique: true
 
-# USERS_COLLECTIONS
-| Column Name        | Data Type           | Constraints  |
-| ------------- |:-------------:| -----:|
-| collection_id      |Integer| Not Null|
-| post_id      | Integer |  Not Null |
+
