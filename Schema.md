@@ -1,4 +1,4 @@
-# USER
+# `user`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`     |integer| not null, primary key|
@@ -13,7 +13,7 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-# LIKES
+# `likes`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key|
@@ -25,7 +25,7 @@
 * index on `post_id`
 * liker_id references `users`
 * post_id references `posts`
-# FOLLOWERS
+# `followers`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `user_id`      |integer| not null, indexed, foreign key|
@@ -34,7 +34,7 @@
 * index on `follow_user_id`
 * `user_id` references `users`
 * `follow_user_id` references `posts`
-# POSTS
+# `post`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`      |integer| primary key, not null|
@@ -49,7 +49,7 @@
 * index on `collection_id`
 * `user_id` references `users`
 * `collection_id` references `collections`
-# COMMENTS
+# `comment`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 |`id`|integer|not null, primary key
@@ -62,7 +62,7 @@
 * index on `post_id`
 * `author_id` references `users`
 * `post_id` references `posts`
-# POST_COLLECTIONS
+# `post_collections`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `collection_id` |integer| not null, indexed, foreign key|
@@ -71,7 +71,7 @@
 * index on `post_id`
 * `collection_id` references `collections`
 * `post_id` references `posts`
-# COLLECTIONS
+# `collection`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`  |integer| not null|
