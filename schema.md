@@ -1,4 +1,4 @@
-# `user`
+# `users`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`     |integer| not null, primary key|
