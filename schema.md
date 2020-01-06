@@ -38,7 +38,7 @@
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`      |integer| primary key, not null|
-| `user_id`   |integer| not null, indexed, foreign key|
+| `author_id`   |integer| not null, indexed, foreign key|
 |`collection_id`|integer|not null, indexed, foreign key
 | `title` | string      |   not null |
 |`body`|text|Not Null|
@@ -47,7 +47,7 @@
 | `modified_at` |datetime|not null|
 * index on `user_id`
 * index on `collection_id`
-* `user_id` references `users`
+* `author_id` references `users`
 * `collection_id` references `collections`
 # `comment`
 | Column Name        | Data Type           | Constraints  |
