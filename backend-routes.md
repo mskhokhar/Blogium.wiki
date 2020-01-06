@@ -5,7 +5,7 @@
 ---
 **`users`**
 * `POST /api/users - sign up`
-* `GET /api/users/:userId - get extra user information`
+* `GET /api/users/:user_id - get extra user information`
 
 **`session`**
 * `POST /api/session - log in`
@@ -16,9 +16,9 @@
 * `POST /api/posts - create a new post`
 
 **`likes`**
-* `POST /api/posts/:postId/likes - like a post`
-* `DELETE /api/posts/:postId/likes - unlike a post`
+* `POST /api/posts/:post_id/likes - like a post`
+* `DELETE /api/posts/:post_id/likes - unlike a post`
 
 **`comment`**
-* `POST /api/posts/:postId/comments - creates a comment under a post`
-* `GET /api/posts/:postId/comments - returns relevant comments for a post`
+* `POST /api/posts/:post_id/comments - creates a comment under a post`
+* `GET /api/posts/:post_id/comments - returns relevant comments for a post`
