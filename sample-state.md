@@ -1,5 +1,9 @@
 ```javascript{
   entities: {
+    posts:{},
+    users:{},
+    likes:{},
+    comments:{},
   },
   ui: {
     loading: true/false
@@ -7,7 +11,7 @@
   errors: {
     login: [],
     signup: [],
-    postForm: [],
+    postForm: []
   },
   session: {
     currentUserId: 25
