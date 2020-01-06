@@ -31,8 +31,8 @@
     comments:{
        1:{
          id: 1,
-         author_id: 2,
-         post_id: 1,
+         authorId: 2,
+         postId: 1,
          body: '......'
        }
     },
@@ -40,7 +40,8 @@
        1:{
          id: 1,
          name: 'health',
-         subtitle: 'Articles to get ahead with your health'
+         subtitle: 'Articles to get ahead with your health',
+         articleIds: []
        }
     }
   },
