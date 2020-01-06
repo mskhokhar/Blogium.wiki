@@ -4,6 +4,7 @@ Components are rendered under these root components:
   * `NavBar`
   * `MainComponents...`
   * `Footer`
+
 Main Components are rendered under the following routes:
 `/`
 * `splash`
