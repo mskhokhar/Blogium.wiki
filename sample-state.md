@@ -6,8 +6,7 @@
          author_id: 2,
          title: 'Peace!',
          body: '......',
-         category_id: 1,
-         views: 23
+         category_id: 1
        }
     },
     users:{
