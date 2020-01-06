@@ -39,16 +39,16 @@
 | ------------- |:-------------:| -----:|
 | `id`      |integer| primary key, not null|
 | `author_id`   |integer| not null, indexed, foreign key|
-|`collection_id`|integer|not null, indexed, foreign key
+|`category_id`|integer|not null, indexed, foreign key
 | `title` | string      |   not null |
 |`body`|text|Not Null|
 |`views`|integer|not null|
 | `created_at` |datetime|not null|
 | `modified_at` |datetime|not null|
 * index on `user_id`
-* index on `collection_id`
+* index on `category_id`
 * `author_id` references `users`
-* `collection_id` references `collections`
+* `category_id` references `collections`
 # `comment`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
@@ -62,22 +62,13 @@
 * index on `post_id`
 * `author_id` references `users`
 * `post_id` references `posts`
-# `post_collections`
-| Column Name        | Data Type           | Constraints  |
-| ------------- |:-------------:| -----:|
-| `collection_id` |integer| not null, indexed, foreign key|
-| `post_id` | integer |  not null, indexed, foreign key |
-* index on `collection_id`
-* index on `post_id`
-* `collection_id` references `collections`
-* `post_id` references `posts`
-# `collection`
+
+# `categories`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`  |integer| not null|
 | `name` | string      | not null, unique, indexed |
 |`subtitle`|string|not null|
-|`followers`|integer|not null|
 * index on `name, unique: true`
 
 
