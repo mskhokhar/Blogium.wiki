@@ -28,8 +28,11 @@
 # `followers`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
+|`id`|integer|not null, primary key|
 | `user_id`      |integer| not null, indexed, foreign key|
 | `follow_user_id`      | integer | not null, indexed, foreign key |
+| `created_at` |datetime|not null|
+| `modified_at` |datetime|not null|
 * index on `user_id`
 * index on `follow_user_id`
 * `user_id` references `users`
