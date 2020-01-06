@@ -6,6 +6,7 @@
          author_id: 2,
          title: 'Peace!',
          body: '......',
+         category_id: 1,
          views: 23
        }
     },
@@ -33,6 +34,13 @@
          author_id: 2,
          post_id: 1,
          body: '......'
+       }
+    },
+    categories:{
+       1:{
+         id: 1,
+         name: 'health',
+         subtitle: 'Articles to get ahead with your health'
        }
     }
   },
