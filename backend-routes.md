@@ -17,7 +17,7 @@
 
 **`likes`**
 * `POST /api/posts/:post_id/likes - like a post`
-* `DELETE /api/posts/:post_id/likes - unlike a post`
+* `DELETE /api/likes - unlike a post`
 
 **`comment`**
 * `POST /api/posts/:post_id/comments - creates a comment under a post`
