@@ -14,11 +14,6 @@ Main Components are rendered under the following routes:
 * `/posts`
   * `PostIndex`
     * `PostIndexItem`
-`/bakeries`
-* `BakerySearch`
-  * `BakeryMap`
-  * `BakeryIndex`
-    * `BakeryIndexItem`
 `/users/:userId`
   * `ProfileComponent`
 * `/posts/new`
