@@ -7,7 +7,7 @@ Components are rendered under these root components:
 
 Main Components are rendered under the following routes:
 * `/`
- * `splash`
+  * `splash`
 * `/signin`
   * `SessionForm`
 * `/signup`
