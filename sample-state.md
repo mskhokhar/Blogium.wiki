@@ -1,4 +1,5 @@
-```javascript{
+```javascript
+{
   entities: {
     posts:{
        1:{
