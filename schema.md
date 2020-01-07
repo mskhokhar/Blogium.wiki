@@ -37,14 +37,14 @@
 * index on `follow_user_id`
 * `user_id` references `users`
 * `follow_user_id` references `posts`
-# `post`
+# `posts`
 | Column Name        | Data Type           | Constraints  |
 | ------------- |:-------------:| -----:|
 | `id`      |integer| primary key, not null|
 | `author_id`   |integer| not null, indexed, foreign key|
 |`category_id`|integer|not null, indexed, foreign key
 | `title` | string      |   not null |
-|`body`|text|Not Null|
+|`body`|text|not Null|
 | `created_at` |datetime|not null|
 | `modified_at` |datetime|not null|
 * index on `user_id`
