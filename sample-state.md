@@ -49,9 +49,8 @@
     loading: true/false
   },
   errors: {
-    login: [],
-    signup: [],
-    postForm: []
+    session: [],
+    post: []
   },
   session: {
     currentUserId: 25
