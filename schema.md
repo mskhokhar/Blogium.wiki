@@ -44,7 +44,7 @@
 | `author_id`   |integer| not null, indexed, foreign key|
 |`category_id`|integer|not null, indexed, foreign key
 | `title` | string      |   not null |
-|`body`|text|not Null|
+|`body`|text|not null|
 | `created_at` |datetime|not null|
 | `modified_at` |datetime|not null|
 * index on `user_id`
