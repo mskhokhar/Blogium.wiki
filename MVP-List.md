@@ -1,0 +1,21 @@
+# MVP List
+
+Bonus: Followers
+Bonus: Notifications 
+1. Hosting on Heroku 
+2. New account creation, login, and guest/demo login ( 2.5 days)
+    * Users can sign up, sign in, log out
+    * Users can use a demo login to try the site
+    * Users can't use certain features without logging
+3. Home Page(1 day)
+    * Landing Page of the app
+    * Details of the app
+4. Post Component(2 days)
+    * User can see all it's post when logged in 
+    * Create a new post
+5. Comment Component (1 day)
+    * User is able to comment on a post
+6. Like( 2 days)
+    * User can like a Post
+    * User can unlike a Post
+7. Production README
