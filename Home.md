@@ -5,9 +5,3 @@ This is my project
 + [Sample state](sample-state)
 + [Frontend routes](frontend-routes)
 + [Backend routes](backend-routes)
-
-
-
-
-
-thats how to create the link table
