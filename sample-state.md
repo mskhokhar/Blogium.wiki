@@ -7,6 +7,7 @@
          author_id: 2,
          title: 'Peace!',
          body: '......',
+         photo_url: '......',
          category_id: 1
        }
     },
