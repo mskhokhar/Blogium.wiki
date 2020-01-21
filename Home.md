@@ -1,4 +1,4 @@
-This is my project
+Welcome to the Blogium wiki!
 
 + [Mvp list](mvp-list)
 + [Database-schema](Schema)
