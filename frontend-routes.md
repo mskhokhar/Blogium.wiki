@@ -1,6 +1,7 @@
 Components are rendered under these root components:
 * `Root`
   * `App`
+  * `Modals`
   * `NavBar`
   * `MainComponents...`
   * `Footer`
@@ -8,14 +9,14 @@ Components are rendered under these root components:
 Main Components are rendered under the following routes:
 * `/`
   * `splash`
-* `/signin`
-  * `SessionForm`
-* `/signup`
-  * `SessionForm`
-* `/posts`
-  * `PostIndex`
+* `/`
+  * `LoginForm`
+* `/`
+  * `signupForm`
+* `/feed`
+  * `feedIndex`
     * `PostIndexItem`
 `/users/:userId`
   * `ProfileComponent`
-* `/posts/new`
-  * `PostForm`
+* `/feed/new`
+  * `FeedForm`
