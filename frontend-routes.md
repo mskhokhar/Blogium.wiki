@@ -16,7 +16,7 @@ Main Components are rendered under the following routes:
   * `feedComponent`
   * `popularPostComponent`
   * `editorPicksComponent`
-  * `/feed/:postId
+  * `/feed/:postId`
     * `feedItemComponent`
     * `/feed/:postId/update`
       * `updatePostComponent`
