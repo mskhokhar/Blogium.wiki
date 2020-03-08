@@ -14,6 +14,8 @@
 **`posts`**
 * `GET /api/posts - return relevant posts`
 * `POST /api/posts - create a new post`
+* `PATCH /api/posts/:postId - update a post`
+* `DELETE /api/posts/:postId - delete a post`
 
 **`likes`**
 * `POST /api/posts/:post_id/likes - like a post`
