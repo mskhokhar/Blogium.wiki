@@ -16,8 +16,9 @@ Bonus: Notifications
 4. Post Component(2 days)
     * User can see all it's post when logged in 
     * Create a new post
-5. Comment Component (1 day)
-    * User is able to comment on a post
+5. Update and Delete Component (1 day)
+    * User is able to update a post.
+    * User is able to delete a post.
 6. Like( 2 days)
     * User can like a Post
     * User can unlike a Post
