@@ -47,7 +47,7 @@
     }
   },
   ui: {
-    modal: null/open,
+    modal: null/'open',
     loading: {
       indexLoading: true/false
     }
