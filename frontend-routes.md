@@ -2,21 +2,27 @@ Components are rendered under these root components:
 * `Root`
   * `App`
   * `Modals`
-  * `NavBar`
+  * `navBarComponent`
   * `MainComponents...`
-  * `Footer`
+  * `footerComponent`
 
 Main Components are rendered under the following routes:
 * `/`
-  * `splash`
-* `/`
-  * `LoginForm`
-* `/`
+  * `homeComponent`
+  * `loginFormComponent`
   * `signupForm`
+
 * `/feed`
-  * `feedIndex`
-    * `PostIndexItem`
+  * `feedComponent`
+  * `popularPostComponent`
+  * `editorPicksComponent`
+  * `/feed/:postId
+    * `feedItemComponent`
+    * `/feed/:postId/update`
+      * `updatePostComponent`
+  * `/feed/new`
+    * `NewFeedItemComponent`
+
 * `/users/:userId`
   * `ProfileComponent`
-* `/feed/new`
-  * `FeedForm`
+
