@@ -16,7 +16,7 @@ Main Components are rendered under the following routes:
 * `/feed`
   * `feedIndex`
     * `PostIndexItem`
-*`/users/:userId`
+* `/users/:userId`
   * `ProfileComponent`
 * `/feed/new`
   * `FeedForm`
