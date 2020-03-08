@@ -4,6 +4,8 @@ This is a website where user can read and write articles about exhaustive list o
 
 Bonus: Followers
 
+Bonus: Comments
+
 Bonus: Notifications 
 1. Hosting on Heroku 
 2. New account creation, login, and guest/demo login ( 2.5 days)
