@@ -47,7 +47,10 @@
     }
   },
   ui: {
-    loading: true/false
+    modal: null/open,
+    loading: {
+      indexLoading: true/false
+    }
   },
   errors: {
     session: [],
